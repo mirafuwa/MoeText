@@ -4,11 +4,11 @@
 
 > 英文仓库名保持 `MoeText`，中文显示名「喵言喵」便于传播。
 
-由 [Project TRM](https://github.com/Turing-Mirror) 开发维护
+由 [Mirafuwa](https://github.com/mirafuwa) 开发维护
 
 [![Licence](https://img.shields.io/badge/LICENSE-MIT-green.svg?style=flat-square)](./LICENSE)
 
-**下载**　[GitHub Releases](https://github.com/Turing-Mirror/MoeText/releases)
+**下载**　[GitHub Releases](https://github.com/mirafuwa/MoeText/releases)
 
 **社媒**　[哔哩哔哩 @图灵镜](https://space.bilibili.com/3546871148579062)　·　[抖音 @图灵镜](https://v.douyin.com/6NxXcrKK9cc)（抖音号 `TuringMirror`）　·　[小红书 @图灵镜](https://www.xiaohongshu.com/user/profile/65f56bf1000000000b00e094)（小红书号 `TuringMirror`）　·　QQ 群 @图灵镜社区（群号 `1077458748`）
 
@@ -65,7 +65,7 @@ app/src/main/java/com/turingmirror/moetext/
 
 ## License
 
-[MIT](LICENSE) © 2026 Project TRM
+[MIT](LICENSE) © 2026 Mirafuwa
 
 ## 致谢
 

@@ -80,7 +80,7 @@ internal fun StatusTab(
             )
             Spacer(Modifier.height(4.dp))
             Text(
-                "MoeText by Project TRM",
+                "MoeText by Mirafuwa",
                 fontSize = 15.sp,
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )
@@ -151,7 +151,7 @@ internal fun StatusTab(
         SectionTitle("社区")
         Spacer(Modifier.height(8.dp))
         PanelCard {
-            LinkRow("GitHub 仓库", "https://github.com/Turing-Mirror/MoeText")
+            LinkRow("GitHub 仓库", "https://github.com/mirafuwa/MoeText")
             LinkRow("哔哩哔哩 @图灵镜", "https://space.bilibili.com/3546871148579062")
             LinkRow("抖音 @图灵镜", "https://v.douyin.com/6NxXcrKK9cc")
             LinkRow("小红书 @图灵镜", "https://www.xiaohongshu.com/user/profile/65f56bf1000000000b00e094")
