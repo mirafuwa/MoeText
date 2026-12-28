@@ -10,7 +10,7 @@
 
 **下载**　[GitHub Releases](https://github.com/mirafuwa/MoeText/releases)
 
-**社媒**　[哔哩哔哩 @图灵镜](https://space.bilibili.com/3546871148579062)　·　[抖音 @图灵镜](https://v.douyin.com/6NxXcrKK9cc)（抖音号 `TuringMirror`）　·　[小红书 @图灵镜](https://www.xiaohongshu.com/user/profile/65f56bf1000000000b00e094)（小红书号 `TuringMirror`）　·　QQ 群 @图灵镜社区（群号 `1077458748`）
+**社媒**　[哔哩哔哩 @Mirafuwa](https://space.bilibili.com/3546871148579062)　[抖音 @Mirafuwa](https://v.douyin.com/6NxXcrKK9cc)　[小红书 @Mirafuwa](https://www.xiaohongshu.com/user/profile/65f56bf1000000000b00e094)　[YouTube @Mirafuwa](https://www.youtube.com/@Mirafuwa)　QQ 群 Mirafuwa 闲聊群（群号 `1077458748`）
 
 ## 功能
 
